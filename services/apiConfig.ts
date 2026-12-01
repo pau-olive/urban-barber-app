@@ -20,7 +20,7 @@ export const DEMO_MODE = !API_BASE || !WP_USER || !WP_APP_PW;
 // Emails que tienen acceso al panel de administración (separados por comas)
 export const ADMIN_EMAILS = (process.env.EXPO_PUBLIC_ADMIN_EMAILS || 'admin@example.com')
   .split(',')
-  .map(e => e.trim().toLowerCase())
+  .map((e: string) => e.trim().toLowerCase())
   .filter(Boolean);
 
 // Basic Auth header listo para usar en fetch()
